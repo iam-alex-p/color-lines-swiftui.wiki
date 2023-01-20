@@ -5,7 +5,7 @@ The goal is to stay in the game as long as possible by building horizontal, vert
 
 Sounds simple, doesn’t it? But the challenge is that three new balls of random color are added after each turn when same-colored line was not formed.
 
-## **Rules:**
+## **Rules**
 * Field size is 9x9
 * The goal is to build horizontal, vertical or diagonal lines of five or more balls of the same color
 * In order to build the line, a player can move one ball per turn if there is horizontal or vertical path exists between two points
@@ -14,14 +14,14 @@ Sounds simple, doesn’t it? But the challenge is that three new balls of random
 * Each turn when line is not formed, three new balls of random color are added to the field
 * Game is over when there are no free squares on the field left
 
-## **Features:**
+## **Features**
 * Written in Swift & SwiftUI
 * Ball movements are animated
 * Player can revert the last move if same-colored line was not formed after the turn
 * Balls which will appear after next unsuccessful turn are shown above the field
 * Works both with Dark & Light Modes
 
-## **Requirements:**
+## **Requirements**
 * Works on iPads and iPhones
 * Minimum OS version is iPadOS 16.0 or iOS 16.0
 
