@@ -1,0 +1,20 @@
+# Color Lines
+**Color Lines** is a simple yet funny board game.
+
+The goal is to stay in the game as long as possible by building horizontal, vertical or diagonal lines of five balls of the same color in order to make these balls disappear.
+
+Sounds simple, doesn’t it? But the challenge is that three new balls of random color are added after each turn when same-colored line was not formed.
+
+## **Rules:**
+* Field size is 9x9
+* The goal is to build horizontal, vertical or diagonal lines of five or more balls of the same color
+* In order to build the line, a player can move one ball per turn if there is horizontal or vertical path exists between two points
+* Player earns points after each move when same-colored line of at least five balls was formed
+* Each turn when line is not formed, three new balls of random color are added to the field
+* Game is over when there are no free squares on the field left
+
+## **Features:**
+* Written in Swift & SwiftUI
+* Ball movements are animated
+* Player can revert the last unsuccessful move
+* 
