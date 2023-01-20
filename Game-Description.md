@@ -16,5 +16,9 @@ Sounds simple, doesn’t it? But the challenge is that three new balls of random
 ## **Features:**
 * Written in Swift & SwiftUI
 * Ball movements are animated
-* Player can revert the last unsuccessful move
-* 
+* Player can revert the last move if same-colored line was not formed after the turn
+* Balls which will appear after next unsuccessful turn are shown above the field
+
+## **Requirements:**
+* Works on iPads and iPhones
+* Minimum OS version is iPadOS 16.0 or iOS 16.0
