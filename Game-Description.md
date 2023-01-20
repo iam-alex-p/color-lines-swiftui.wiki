@@ -19,6 +19,7 @@ Sounds simple, doesn’t it? But the challenge is that three new balls of random
 * Ball movements are animated
 * Player can revert the last move if same-colored line was not formed after the turn
 * Balls which will appear after next unsuccessful turn are shown above the field
+* Works both with Dark & Light Modes
 
 ## **Requirements:**
 * Works on iPads and iPhones
