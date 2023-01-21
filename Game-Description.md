@@ -1,7 +1,7 @@
 # Color Lines
 **Color Lines** is a simple yet funny board game.
 
-The goal is to stay in the game as long as possible by building horizontal, vertical or diagonal lines of five balls or more of the same color in order to make these balls disappear.
+The goal is to stay in the game as long as possible by building horizontal, vertical or diagonal lines of five or more balls of the same color in order to make these balls disappear.
 
 Sounds simple, doesn’t it? But the challenge is that three new balls of random color are added after each turn when same-colored line was not formed.
 
