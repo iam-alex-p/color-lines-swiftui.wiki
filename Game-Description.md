@@ -12,7 +12,7 @@ Sounds simple, doesn’t it? But the challenge is that three new balls of random
 * Player earns points after each move when same-colored line of at least five balls was formed
 * Points are earned based on the formula: _**(n - 5 + 1) * n**_ where _**n**_ - amount same-colored balls in assembled line
 * Each turn when line is not formed, three new balls of random color are added to the field
-* Game is over when there are no free squares on the field left
+* Game is over when there are no free squares left on the field
 
 ## **Features**
 * Written in Swift & SwiftUI
